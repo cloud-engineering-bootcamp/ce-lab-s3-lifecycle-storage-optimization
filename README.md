@@ -1,57 +1,20 @@
-# Lab M7.07 - S3 Lifecycle and Storage Optimization
-
-**Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-s3-lifecycle-storage-optimization](https://github.com/cloud-engineering-bootcamp/ce-lab-s3-lifecycle-storage-optimization)
-
-**Activity Type:** Individual  
-**Estimated Time:** 45-60 minutes
-
-## Learning Objectives
-
-Based on Module 7 Day 4 lessons
-
-## Prerequisites
-
-- [ ] AWS account with appropriate permissions
-- [ ] Completed Module 7 lessons through Day 4
-
-## Introduction
-
-This lab applies concepts from the lessons to real AWS resources.
-
-## Your Task
-
-Complete hands-on exercises following lab instructions.
-
-**Time limit:** 45-60 minutes
-
-## Step-by-Step Instructions
-
-### Core Steps
-
-Follow detailed instructions in the lab guide (to be provided by instructor).
-
-Key activities include:
-- Analyzing current state
-- Implementing optimizations
-- Measuring results
-- Documenting findings
-
-## Submission
-
-Submit GitHub repository with:
-1. Lab report documenting your work
-2. Screenshots of results
-3. README with summary
-
-## Verification Checklist
-
-- [ ] Completed all required steps
-- [ ] Documented findings
-- [ ] Captured screenshots
-- [ ] Submitted to GitHub
-
-## Additional Resources
-
-Refer to Module 7 Day 4 lessons and AWS documentation.
-
-**Good luck! 🚀**
+# Lab M7.07 - S3 Lifecycle Policies and Storage Optimization
+ 
+## What I Did
+- Created three S3 buckets simulating logs, analytics, and compliance data tiers
+- Analyzed storage usage and established a cost baseline
+- Applied lifecycle policies: Standard → IA → Glacier → Delete for logs
+- Configured Intelligent-Tiering for analytics data
+- Enabled S3 Storage Lens for account-wide monitoring
+ 
+## Key Findings
+- XX% of stored data was older than 90 days and still in Standard class
+- Lifecycle policies projected to save ~$X.XX/month (XX% reduction)
+- Intelligent-Tiering eliminates the need to predict access patterns
+- Multipart upload cleanup prevents hidden cost accumulation
+ 
+## Screenshots
+- S3 bucket listing with storage details
+- Lifecycle policy configuration
+- Storage Lens dashboard
+- Cost comparison calculations
