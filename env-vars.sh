@@ -1,0 +1,6 @@
+export BUCKET_SUFFIX="523606"
+
+
+
+
+
